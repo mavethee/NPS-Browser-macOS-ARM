@@ -1,4 +1,47 @@
 # Changelog
+
+## v2.0.0
+Complete Apple Silicon (`arm64`) rewrite directly superseding archived upstream `v1.4.6` (`JK3Y/NPS-Browser-macOS`).
+
+### Architecture & Platform
+- Rewritten in **SwiftUI** and **Swift Concurrency** targeting **macOS 14.0+** on **Apple Silicon (`arm64`)** — no Rosetta 2 required.
+- Removed all 12 third-party dependencies (`RealmSwift`, `Alamofire`, `AlamofireImage`, `Promises`, `Queuer`, `Fuzi`, `SwiftyUserDefaults`, `SwiftyBeaver`, `Zip`, vendored `Files.swift`, Core Data leftovers). Built solely on Apple system frameworks (`SwiftUI`, `URLSession`, `CryptoKit`, `XMLParser`, `OSLog`, `UserNotifications`, `FileManager`).
+- Replaced the outdated x86_64 `pkg2zip` v1.9 binary with native `arm64` [`lusid1/pkg2zip`](https://github.com/lusid1/pkg2zip) v2.6 (reproducible via `scripts/build-pkg2zip.sh`).
+- Replaced the x86_64 `vitaupdatelinks` binary with native Swift `CryptoKit` HMAC-SHA256.
+- Replaced Realm with atomic JSON storage (`~/Library/Application Support/JK3Y.NPS-Browser/`), automatically migrating v1.x preferences and download queue.
+- Upgraded default NoPayStation TSV sources to HTTPS and scoped ATS exceptions in `Info.plist` strictly to Sony/NPS domains.
+
+### Added
+- Redesigned native macOS interface: Console & Library sidebar (`PS Vita`, `PS3`, `PSP`, `PSX`, `PSM`, `Bookmarks`, `Downloads`), live disk space bar, **List view** with cover thumbnails, **Cover Grid view**, full-page **Downloads** & **Bookmarks** views, and a product-card **Inspector**.
+- Support for all 17 official NoPayStation catalogs (`PSV`, `PS3`, `PSP`, `PSX`, `PSM` including Games, DLCs, Themes, Updates, Demos, and Avatars) plus one-click **Update All Databases (`⌘⇧R`)**.
+- Official **PS3 game updates** support alongside PS Vita updates.
+- Related DLC detection for games with one-click **Download All DLCs** (including automatic `.rap` for PS3/PSP).
+- `All` and `INT` region filters.
+- Separate Download and Extraction directories, plus quick **Open Library Folder (`⌘⇧O`)**.
+- Multi-select downloads, duplicate download guard, and `||` OR search syntax (matching Title, Title ID, Content ID, and Original Name).
+- Live download speed, ETA, inline catalog status badges, low disk space warnings, and queue persistence on every state change.
+- One-click **Copy zRIF / Copy RAP / Copy Title ID / Copy Content ID** (for Vita3K & RPCS3).
+- Optional streaming SHA-256 checksum verification before extraction.
+- Optional readable PS3 `.pkg` filenames and automatic `PS3/exdata/<ContentID>.rap` output.
+- Bookmark search, sorting (date, name, console), and JSON export/import backup.
+- Full English (`en`), Polish (`pl`), and Simplified Chinese (`zh-Hans`) localization across UI and status strings.
+- Swift Testing unit test suite (`18` tests), `.app`/`.dmg` packaging script (`diskutil image` + `hdiutil` fallback), and GitHub Actions CI/Release workflows.
+
+### Fixed (vs upstream v1.4.6)
+- Fixed startup/download crashes when download folders were missing or moved (`#57`, `#71`, `#78`).
+- Fixed UI freeze, missing extraction directory crash, stdout pipe deadlock, and premature `.pkg` deletion on failed `pkg2zip` runs (`#53`, `#68`).
+- Fixed crashes on rapid selection, empty search results, and missing/malformed TSV fields (`#46`, `#72`).
+- Fixed crash downloading Vita titles that only have a Compatibility Patch without a base Compatibility Pack (`#54`, `#69`).
+- Fixed pause/resume failures and lost `resumeData` across app restarts (`#51`, `#79`).
+- Fixed concurrent download limit being ignored (`#39`).
+- Fixed Finder `-50` error and path duplication in "Show in Finder" (`#49`, `#77`).
+- Fixed HTTP HTML/XML error responses being saved as valid `.pkg` downloads (`#76`).
+- Fixed macOS `UserNotifications` delivery and removed global `NSTableView.keyDown` override.
+
+## v1.4.6
+### Fixed
+- 404.html file on RAP download is now fixed.
+
 ## v1.4.5
 ### Fixed
 - Merged an update to fix localization files (@L1cardo)

@@ -1,0 +1,169 @@
+/* General */
+"app.name" = "NPS Browser";
+"menu.database" = "Database";
+"menu.reload" = "Reload Current Catalog";
+"menu.reload_all" = "Update All Databases";
+"menu.open_library" = "Open Library Folder";
+"menu.check_updates" = "Check for Updates…";
+"menu.toggle_details" = "Toggle Details Inspector";
+
+/* Sidebar */
+"sidebar.consoles" = "Consoles";
+"sidebar.library" = "Library";
+
+/* Categories & Kinds */
+"category.singular.game" = "Game";
+"category.singular.dlc" = "DLC";
+"category.singular.theme" = "Theme";
+"category.singular.update" = "Update";
+"category.singular.demo" = "Demo";
+"category.singular.avatar" = "Avatar";
+"category.plural.games" = "Games";
+"category.plural.dlcs" = "DLCs";
+"category.plural.themes" = "Themes";
+"category.plural.updates" = "Updates";
+"category.plural.demos" = "Demos";
+"category.plural.avatars" = "Avatars";
+"kind.cpack" = "Compat Pack";
+"kind.cpatch" = "Compat Patch";
+"region.all" = "All";
+"rap.not_required" = "Not Required";
+"rap.missing" = "Missing";
+"rap.unlock_by_dlc" = "Unlocked by DLC";
+
+/* Loading */
+"loading.downloading_catalog" = "Downloading %@…";
+"loading.parsing_catalog" = "Parsing %@…";
+"loading.downloading_cpacks" = "Downloading compatibility packs…";
+"loading.downloading_cpatches" = "Downloading compatibility patches…";
+"loading.updating_all" = "Updating %@ (%d/%d)…";
+
+/* Toolbar & Filters */
+"toolbar.catalog" = "Catalog";
+"toolbar.region" = "Region";
+"toolbar.search_placeholder" = "Search…";
+"toolbar.reload" = "Reload";
+"toolbar.bookmarks" = "Bookmarks";
+"toolbar.downloads" = "Downloads";
+"toolbar.details" = "Inspector";
+
+/* Table Columns */
+"col.title_id" = "Title ID";
+"col.region" = "Region";
+"col.name" = "Name";
+"col.size" = "Size";
+"col.modified" = "Last Modified";
+
+/* Catalog Empty States */
+"catalog.empty_title" = "No Items Found";
+"catalog.empty_subtitle" = "Try changing the search filter or region, or press ⌘R to reload the catalog.";
+"catalog.status_count" = "%d of %d items";
+
+/* Details Panel */
+"details.none_selected" = "Select a title to view details";
+"details.multi_selected" = "%d titles selected";
+"details.multi_hint" = "Queue all valid selected items with a single click.";
+"details.title_id" = "Title ID";
+"details.content_id" = "Content ID";
+"details.region" = "Region";
+"details.required_fw" = "Min. FW";
+"details.app_version" = "Version";
+"details.file_size" = "Size";
+"details.sha256" = "SHA-256";
+"details.sha256_available" = "Available";
+"details.sha256_none" = "Not provided";
+"details.download_options" = "Download";
+"details.include_update" = "Latest Update";
+"details.include_updates" = "Game Updates";
+"details.include_cpack" = "Compatibility Pack";
+"details.include_rap" = "RAP License";
+"details.download" = "Download";
+"details.download_selected" = "Download %d Selected";
+"details.bookmark_add" = "Add Bookmark";
+"details.bookmark_remove" = "Remove Bookmark";
+"details.missing_link" = "Download link unavailable";
+"details.copy_title_id" = "Copy Title ID";
+"details.copy_content_id" = "Copy Content ID";
+"details.copy_zrif" = "Copy zRIF";
+"details.copy_rap" = "Copy RAP Key";
+"details.copy_url" = "Copy PKG URL";
+"details.copied" = "Copied";
+"details.related_dlcs" = "Related DLCs";
+"details.download_all_dlcs" = "Download All %d DLCs";
+"details.download_all_short" = "Download All";
+"details.copy_short" = "Copy";
+"details.extras_section" = "Extras & Add-ons";
+"details.info_section" = "Information";
+"status.free_space" = "%@ free";
+
+/* Downloads */
+"downloads.title" = "Downloads";
+"downloads.empty" = "No downloads yet";
+"downloads.empty_subtitle" = "Downloaded games, updates, and DLCs will appear here.";
+"downloads.section.active" = "Active";
+"downloads.section.finished" = "Completed & Failed";
+"downloads.clear_finished" = "Clear Finished";
+"downloads.status.queued" = "Queued…";
+"downloads.status.downloading" = "Downloading…";
+"downloads.status.verifying" = "Verifying SHA-256…";
+"downloads.status.extracting" = "Extracting…";
+"downloads.status.paused" = "Paused";
+"downloads.status.completed" = "Completed";
+"downloads.action.pause" = "Pause";
+"downloads.action.resume" = "Resume";
+"downloads.action.reveal" = "Show in Finder";
+"downloads.action.remove" = "Remove";
+
+/* Bookmarks */
+"bookmarks.title" = "Bookmarks";
+"bookmarks.empty" = "No bookmarks saved";
+"bookmarks.empty_subtitle" = "Click the star icon on any title to save it here.";
+"bookmarks.search" = "Filter bookmarks…";
+"bookmarks.sort.date" = "Date Added";
+"bookmarks.sort.name" = "Name";
+"bookmarks.sort.console" = "Console";
+"bookmarks.export" = "Export Bookmarks…";
+"bookmarks.import" = "Import Bookmarks…";
+"bookmarks.export_short" = "Export";
+"bookmarks.import_short" = "Import";
+"bookmarks.imported" = "Imported %d bookmarks.";
+
+/* Preferences */
+"prefs.tab.general" = "General";
+"prefs.tab.extraction" = "Extraction";
+"prefs.tab.sources" = "Sources";
+"prefs.download_folder" = "Download Folder";
+"prefs.extraction_folder" = "Extraction Folder";
+"prefs.choose" = "Choose…";
+"prefs.same_as_download" = "Same as Download";
+"prefs.concurrent_downloads" = "Concurrent Downloads";
+"prefs.hide_invalid" = "Hide items with missing link or zRIF";
+"prefs.verify_sha256" = "Verify SHA-256 checksum after download";
+"prefs.pretty_ps3" = "Use readable filenames for PS3 packages";
+"prefs.check_updates_launch" = "Check for app updates on launch";
+"prefs.extract_after_dl" = "Extract packages after downloading";
+"prefs.keep_pkg" = "Keep .pkg / .ppk files after extraction";
+"prefs.save_as_zip" = "Save decrypted package as .zip";
+"prefs.create_license" = "Create work.bin license (zRIF)";
+"prefs.compress_psp" = "Compress PSP ISO to CSO";
+"prefs.compression_level" = "Compression Level";
+"prefs.compat_packs" = "Compatibility Packs";
+"prefs.compat_patches" = "Compatibility Patches";
+"prefs.reset_defaults" = "Reset Defaults";
+"prefs.cancel" = "Revert";
+"prefs.save" = "Save";
+"prefs.invalid_url" = "Invalid .%@ URL for %@: %@";
+
+/* Alerts & Updates */
+"alert.ok" = "OK";
+"alert.error_title" = "Error";
+"alert.update_available_title" = "Update Available";
+"alert.update_available_body" = "Version %@ is available on GitHub (current: %@).";
+"alert.up_to_date_title" = "Up to Date";
+"alert.up_to_date_body" = "NPS Browser %@ is the latest version.";
+"alert.open_release" = "Open Release Page";
+"alert.loading_cancel" = "Cancel";
+"alert.low_space_title" = "Low Disk Space";
+"alert.low_space_body" = "The selected download needs about %@, but only %@ is free on the target drive.";
+"alert.download_anyway" = "Download Anyway";
+"alert.no_updates_found" = "No official game updates were found for %@.";

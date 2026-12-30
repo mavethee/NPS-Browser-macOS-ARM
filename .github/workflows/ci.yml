@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [macos-arm, main, master]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run unit tests
+        run: swift test
+
+      - name: Build arm64 app bundle
+        env:
+          VERSION: 2.0.0-ci
+        run: |
+          chmod +x scripts/package-app.sh
+          ./scripts/package-app.sh
+          codesign --verify --deep --strict "dist/NPS Browser.app"

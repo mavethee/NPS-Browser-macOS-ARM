@@ -1,0 +1,169 @@
+/* Ogólne */
+"app.name" = "NPS Browser";
+"menu.database" = "Baza danych";
+"menu.reload" = "Odśwież bieżący katalog";
+"menu.reload_all" = "Aktualizuj wszystkie bazy";
+"menu.open_library" = "Otwórz folder biblioteki";
+"menu.check_updates" = "Sprawdź aktualizacje…";
+"menu.toggle_details" = "Pokaż lub ukryj inspektor";
+
+/* Pasek boczny */
+"sidebar.consoles" = "Konsole";
+"sidebar.library" = "Biblioteka";
+
+/* Kategorie i typy */
+"category.singular.game" = "Gra";
+"category.singular.dlc" = "DLC";
+"category.singular.theme" = "Motyw";
+"category.singular.update" = "Aktualizacja";
+"category.singular.demo" = "Demo";
+"category.singular.avatar" = "Awatar";
+"category.plural.games" = "Gry";
+"category.plural.dlcs" = "DLC";
+"category.plural.themes" = "Motywy";
+"category.plural.updates" = "Aktualizacje";
+"category.plural.demos" = "Dema";
+"category.plural.avatars" = "Awatary";
+"kind.cpack" = "Kompatybilność";
+"kind.cpatch" = "Patch";
+"region.all" = "Wszystkie";
+"rap.not_required" = "Niewymagana";
+"rap.missing" = "Brak";
+"rap.unlock_by_dlc" = "Odblokowywana przez DLC";
+
+/* Ładowanie */
+"loading.downloading_catalog" = "Pobieranie: %@…";
+"loading.parsing_catalog" = "Przetwarzanie: %@…";
+"loading.downloading_cpacks" = "Pobieranie pakietów kompatybilności…";
+"loading.downloading_cpatches" = "Pobieranie patchy kompatybilności…";
+"loading.updating_all" = "Aktualizowanie: %@ (%d/%d)…";
+
+/* Pasek narzędzi i filtry */
+"toolbar.catalog" = "Katalog";
+"toolbar.region" = "Region";
+"toolbar.search_placeholder" = "Szukaj…";
+"toolbar.reload" = "Odśwież";
+"toolbar.bookmarks" = "Zakładki";
+"toolbar.downloads" = "Pobieranie";
+"toolbar.details" = "Szczegóły";
+
+/* Kolumny tabeli */
+"col.title_id" = "Title ID";
+"col.region" = "Region";
+"col.name" = "Tytuł";
+"col.size" = "Rozmiar";
+"col.modified" = "Zmodyfikowano";
+
+/* Puste stany katalogu */
+"catalog.empty_title" = "Brak wyników";
+"catalog.empty_subtitle" = "Zmień wyszukiwanie lub region albo naciśnij ⌘R, aby odświeżyć katalog.";
+"catalog.status_count" = "%d z %d pozycji";
+
+/* Panel szczegółów */
+"details.none_selected" = "Wybierz pozycję, aby zobaczyć szczegóły";
+"details.multi_selected" = "Zaznaczono %d pozycji";
+"details.multi_hint" = "Dodaj wszystkie poprawne zaznaczone pozycje do kolejki jednym kliknięciem.";
+"details.title_id" = "Title ID";
+"details.content_id" = "Content ID";
+"details.region" = "Region";
+"details.required_fw" = "Min. FW";
+"details.app_version" = "Wersja";
+"details.file_size" = "Rozmiar";
+"details.sha256" = "SHA-256";
+"details.sha256_available" = "Dostępna";
+"details.sha256_none" = "Brak";
+"details.download_options" = "Pobieranie";
+"details.include_update" = "Najnowsza aktualizacja";
+"details.include_updates" = "Aktualizacje gry";
+"details.include_cpack" = "Pakiet kompatybilności";
+"details.include_rap" = "Licencja RAP";
+"details.download" = "Pobierz";
+"details.download_selected" = "Pobierz zaznaczone (%d)";
+"details.bookmark_add" = "Dodaj do zakładek";
+"details.bookmark_remove" = "Usuń z zakładek";
+"details.missing_link" = "Brak linku pobierania";
+"details.copy_title_id" = "Kopiuj Title ID";
+"details.copy_content_id" = "Kopiuj Content ID";
+"details.copy_zrif" = "Kopiuj zRIF";
+"details.copy_rap" = "Kopiuj klucz RAP";
+"details.copy_url" = "Kopiuj adres PKG";
+"details.copied" = "Skopiowano";
+"details.related_dlcs" = "Powiązane DLC";
+"details.download_all_dlcs" = "Pobierz wszystkie DLC (%d)";
+"details.download_all_short" = "Pobierz wszystkie";
+"details.copy_short" = "Kopiuj";
+"details.extras_section" = "Dodatki i klucze";
+"details.info_section" = "Szczegóły";
+"status.free_space" = "Wolne: %@";
+
+/* Pobieranie */
+"downloads.title" = "Pobieranie";
+"downloads.empty" = "Brak pobierań";
+"downloads.empty_subtitle" = "Tutaj pojawią się aktywne i ukończone pobierania.";
+"downloads.section.active" = "Aktywne";
+"downloads.section.finished" = "Ukończone i błędy";
+"downloads.clear_finished" = "Wyczyść ukończone";
+"downloads.status.queued" = "W kolejce…";
+"downloads.status.downloading" = "Pobieranie…";
+"downloads.status.verifying" = "Weryfikacja SHA-256…";
+"downloads.status.extracting" = "Rozpakowywanie…";
+"downloads.status.paused" = "Wstrzymano";
+"downloads.status.completed" = "Ukończono";
+"downloads.action.pause" = "Wstrzymaj";
+"downloads.action.resume" = "Wznów";
+"downloads.action.reveal" = "Pokaż w Finderze";
+"downloads.action.remove" = "Usuń";
+
+/* Zakładki */
+"bookmarks.title" = "Zakładki";
+"bookmarks.empty" = "Brak zapisanych zakładek";
+"bookmarks.empty_subtitle" = "Kliknij gwiazdkę przy dowolnym tytule, aby dodać go do ulubionych.";
+"bookmarks.search" = "Filtruj zakładki…";
+"bookmarks.sort.date" = "Data dodania";
+"bookmarks.sort.name" = "Tytuł";
+"bookmarks.sort.console" = "Konsola";
+"bookmarks.export" = "Eksportuj zakładki…";
+"bookmarks.import" = "Importuj zakładki…";
+"bookmarks.export_short" = "Eksportuj";
+"bookmarks.import_short" = "Importuj";
+"bookmarks.imported" = "Zaimportowano %d zakładek.";
+
+/* Ustawienia */
+"prefs.tab.general" = "Ogólne";
+"prefs.tab.extraction" = "Rozpakowywanie";
+"prefs.tab.sources" = "Źródła";
+"prefs.download_folder" = "Folder pobierania";
+"prefs.extraction_folder" = "Folder rozpakowywania";
+"prefs.choose" = "Wybierz…";
+"prefs.same_as_download" = "Taki jak pobierania";
+"prefs.concurrent_downloads" = "Równoczesne pobierania";
+"prefs.hide_invalid" = "Ukryj pozycje bez linku lub zRIF";
+"prefs.verify_sha256" = "Weryfikuj sumę SHA-256 po pobraniu";
+"prefs.pretty_ps3" = "Czytelne nazwy plików dla paczek PS3";
+"prefs.check_updates_launch" = "Sprawdzaj aktualizacje przy uruchomieniu";
+"prefs.extract_after_dl" = "Rozpakuj paczki po pobraniu";
+"prefs.keep_pkg" = "Zachowaj pliki .pkg / .ppk po rozpakowaniu";
+"prefs.save_as_zip" = "Zapisz odszyfrowaną paczkę jako .zip";
+"prefs.create_license" = "Utwórz licencję work.bin (zRIF)";
+"prefs.compress_psp" = "Kompresuj obrazy PSP ISO do CSO";
+"prefs.compression_level" = "Poziom kompresji";
+"prefs.compat_packs" = "Pakiety kompatybilności";
+"prefs.compat_patches" = "Patche kompatybilności";
+"prefs.reset_defaults" = "Przywróć domyślne";
+"prefs.cancel" = "Cofnij zmiany";
+"prefs.save" = "Zapisz";
+"prefs.invalid_url" = "Nieprawidłowy adres (.%@) dla %@: %@";
+
+/* Alerty i aktualizacje */
+"alert.ok" = "OK";
+"alert.error_title" = "Błąd";
+"alert.update_available_title" = "Dostępna aktualizacja";
+"alert.update_available_body" = "Wersja %@ jest dostępna na GitHubie (zainstalowana: %@).";
+"alert.up_to_date_title" = "Aplikacja jest aktualna";
+"alert.up_to_date_body" = "NPS Browser %@ to najnowsza wersja.";
+"alert.open_release" = "Otwórz stronę wydania";
+"alert.loading_cancel" = "Anuluj";
+"alert.low_space_title" = "Mało miejsca na dysku";
+"alert.low_space_body" = "Wybrane pobieranie wymaga ok. %@, a na dysku docelowym pozostało tylko %@.";
+"alert.download_anyway" = "Pobierz mimo to";
+"alert.no_updates_found" = "Nie znaleziono oficjalnych aktualizacji dla %@.";

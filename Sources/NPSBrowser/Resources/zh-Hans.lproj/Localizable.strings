@@ -1,0 +1,169 @@
+/* 通用 */
+"app.name" = "NPS Browser";
+"menu.database" = "数据库";
+"menu.reload" = "刷新当前目录";
+"menu.reload_all" = "更新全部数据库";
+"menu.open_library" = "打开下载库文件夹";
+"menu.check_updates" = "检查更新…";
+"menu.toggle_details" = "切换详情栏";
+
+/* 侧边栏 */
+"sidebar.consoles" = "主机平台";
+"sidebar.library" = "资料库";
+
+/* 分类与类型 */
+"category.singular.game" = "游戏";
+"category.singular.dlc" = "DLC";
+"category.singular.theme" = "主题";
+"category.singular.update" = "更新";
+"category.singular.demo" = "试玩版";
+"category.singular.avatar" = "头像";
+"category.plural.games" = "游戏";
+"category.plural.dlcs" = "DLC";
+"category.plural.themes" = "主题";
+"category.plural.updates" = "更新";
+"category.plural.demos" = "试玩版";
+"category.plural.avatars" = "头像";
+"kind.cpack" = "兼容包";
+"kind.cpatch" = "兼容补丁";
+"region.all" = "全部";
+"rap.not_required" = "无需授权";
+"rap.missing" = "缺失";
+"rap.unlock_by_dlc" = "通过 DLC 解锁";
+
+/* 加载 */
+"loading.downloading_catalog" = "正在下载 %@…";
+"loading.parsing_catalog" = "正在解析 %@…";
+"loading.downloading_cpacks" = "正在下载兼容包列表…";
+"loading.downloading_cpatches" = "正在下载兼容补丁列表…";
+"loading.updating_all" = "正在更新 %@ (%d/%d)…";
+
+/* 工具栏与筛选 */
+"toolbar.catalog" = "目录";
+"toolbar.region" = "地区";
+"toolbar.search_placeholder" = "搜索…";
+"toolbar.reload" = "刷新";
+"toolbar.bookmarks" = "书签";
+"toolbar.downloads" = "下载";
+"toolbar.details" = "详情";
+
+/* 表格列 */
+"col.title_id" = "Title ID";
+"col.region" = "地区";
+"col.name" = "名称";
+"col.size" = "大小";
+"col.modified" = "最后修改";
+
+/* 空状态 */
+"catalog.empty_title" = "未找到项目";
+"catalog.empty_subtitle" = "尝试更改搜索词或地区，或按 ⌘R 刷新目录。";
+"catalog.status_count" = "%d / %d 项";
+
+/* 详情面板 */
+"details.none_selected" = "选择一个项目以查看详情";
+"details.multi_selected" = "已选择 %d 项";
+"details.multi_hint" = "一键将所有有效的已选项目加入队列。";
+"details.title_id" = "Title ID";
+"details.content_id" = "Content ID";
+"details.region" = "地区";
+"details.required_fw" = "最低固件";
+"details.app_version" = "版本";
+"details.file_size" = "大小";
+"details.sha256" = "SHA-256";
+"details.sha256_available" = "可用";
+"details.sha256_none" = "未提供";
+"details.download_options" = "下载";
+"details.include_update" = "最新补丁";
+"details.include_updates" = "游戏更新补丁";
+"details.include_cpack" = "兼容包";
+"details.include_rap" = "RAP 授权文件";
+"details.download" = "下载";
+"details.download_selected" = "下载已选 (%d)";
+"details.bookmark_add" = "添加书签";
+"details.bookmark_remove" = "移除书签";
+"details.missing_link" = "暂无下载链接";
+"details.copy_title_id" = "复制 Title ID";
+"details.copy_content_id" = "复制 Content ID";
+"details.copy_zrif" = "复制 zRIF";
+"details.copy_rap" = "复制 RAP 密钥";
+"details.copy_url" = "复制 PKG 链接";
+"details.copied" = "已复制";
+"details.related_dlcs" = "关联 DLC";
+"details.download_all_dlcs" = "下载全部 %d 个 DLC";
+"details.download_all_short" = "下载全部";
+"details.copy_short" = "复制";
+"details.extras_section" = "附加内容与密钥";
+"details.info_section" = "详细信息";
+"status.free_space" = "可用空间 %@";
+
+/* 下载 */
+"downloads.title" = "下载";
+"downloads.empty" = "暂无下载任务";
+"downloads.empty_subtitle" = "已加入队列及已完成的项目将显示在这里。";
+"downloads.section.active" = "进行中";
+"downloads.section.finished" = "已完成与失败";
+"downloads.clear_finished" = "清除已完成";
+"downloads.status.queued" = "排队中…";
+"downloads.status.downloading" = "正在下载…";
+"downloads.status.verifying" = "正在校验 SHA-256…";
+"downloads.status.extracting" = "正在解压…";
+"downloads.status.paused" = "已暂停";
+"downloads.status.completed" = "已完成";
+"downloads.action.pause" = "暂停";
+"downloads.action.resume" = "继续";
+"downloads.action.reveal" = "在访达中显示";
+"downloads.action.remove" = "移除";
+
+/* 书签 */
+"bookmarks.title" = "书签";
+"bookmarks.empty" = "暂无书签";
+"bookmarks.empty_subtitle" = "点击任意项目的星标即可收藏到此列表。";
+"bookmarks.search" = "筛选书签…";
+"bookmarks.sort.date" = "添加日期";
+"bookmarks.sort.name" = "名称";
+"bookmarks.sort.console" = "主机平台";
+"bookmarks.export" = "导出书签…";
+"bookmarks.import" = "导入书签…";
+"bookmarks.export_short" = "导出";
+"bookmarks.import_short" = "导入";
+"bookmarks.imported" = "已导入 %d 条书签。";
+
+/* 偏好设置 */
+"prefs.tab.general" = "通用";
+"prefs.tab.extraction" = "解压";
+"prefs.tab.sources" = "数据源";
+"prefs.download_folder" = "下载文件夹";
+"prefs.extraction_folder" = "解压文件夹";
+"prefs.choose" = "选择…";
+"prefs.same_as_download" = "与下载文件夹相同";
+"prefs.concurrent_downloads" = "同时下载数量";
+"prefs.hide_invalid" = "隐藏缺少链接或 zRIF 的项目";
+"prefs.verify_sha256" = "下载后校验 SHA-256 哈希";
+"prefs.pretty_ps3" = "为 PS3 文件使用易读文件名";
+"prefs.check_updates_launch" = "启动时检查应用更新";
+"prefs.extract_after_dl" = "下载完成后自动解压";
+"prefs.keep_pkg" = "解压后保留 .pkg / .ppk 文件";
+"prefs.save_as_zip" = "将解密后的包保存为 .zip";
+"prefs.create_license" = "创建 work.bin 授权 (zRIF)";
+"prefs.compress_psp" = "将 PSP ISO 压缩为 CSO";
+"prefs.compression_level" = "压缩等级";
+"prefs.compat_packs" = "兼容包列表";
+"prefs.compat_patches" = "兼容补丁列表";
+"prefs.reset_defaults" = "恢复默认";
+"prefs.cancel" = "还原";
+"prefs.save" = "保存";
+"prefs.invalid_url" = "%2$@ 的 .%1$@ 链接无效：%3$@";
+
+/* 提示与更新 */
+"alert.ok" = "确定";
+"alert.error_title" = "错误";
+"alert.update_available_title" = "发现新版本";
+"alert.update_available_body" = "GitHub 上已有新版本 %@（当前版本：%@）。";
+"alert.up_to_date_title" = "已是最新版本";
+"alert.up_to_date_body" = "NPS Browser %@ 已是最新版本。";
+"alert.open_release" = "打开发布页面";
+"alert.loading_cancel" = "取消";
+"alert.low_space_title" = "磁盘空间不足";
+"alert.low_space_body" = "所选下载大约需要 %@，但目标磁盘仅剩余 %@。";
+"alert.download_anyway" = "仍然下载";
+"alert.no_updates_found" = "未找到 %@ 的官方更新补丁。";
